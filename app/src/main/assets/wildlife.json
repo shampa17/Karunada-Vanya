@@ -1,0 +1,164 @@
+{
+  "species": [
+    {
+      "id": "black_panther",
+      "category": "MAMMAL",
+      "kannadaName": "ಕರಿ ಚಿರತೆ",
+      "englishName": "Black Panther",
+      "scientificName": "Panthera pardus fusca",
+      "habitat": "Dense forests of Western Ghats and Karnataka border landscapes.",
+      "ecologicalImportance": "Apex predator regulating deer and wild boar populations, maintaining forest balance.",
+      "funFacts": [
+        "Melanistic leopards — black coat helps night camouflage.",
+        "Excellent climbers; often cached prey on trees.",
+        "Territorial signs include scrapes and scent marks."
+      ],
+      "conservationStatus": "Vulnerable (melanistic morph of Indian leopard)",
+      "imageUrl": "https://images.unsplash.com/photo-1564349683136-77e545dba11d?w=1200&q=80"
+    },
+    {
+      "id": "bengal_tiger",
+      "category": "MAMMAL",
+      "kannadaName": "ಹುಲಿ",
+      "englishName": "Bengal Tiger",
+      "scientificName": "Panthera tigris tigris",
+      "habitat": "Tropical dry and moist deciduous forests of Bandipur, Nagarhole, BRT.",
+      "ecologicalImportance": "Keystone carnivore shaping prey behaviour and ecosystem structure.",
+      "funFacts": [
+        "Unique stripe patterns identify individuals.",
+        "Powerful swimmers — patrol river corridors.",
+        "Vocalizations include roars, chuffs, and moans."
+      ],
+      "conservationStatus": "Endangered",
+      "imageUrl": "https://images.unsplash.com/photo-1549366021-9ddb9cdef034?w=1200&q=80"
+    },
+    {
+      "id": "asian_elephant",
+      "category": "MAMMAL",
+      "kannadaName": "ಏಷಿಯನ್ ಆನೆ",
+      "englishName": "Asian Elephant",
+      "scientificName": "Elephas maximus",
+      "habitat": "Forest corridors, bamboo brakes, riparian belts across Karnataka.",
+      "ecologicalImportance": "Forest gardeners — seed dispersal and trail creation aid biodiversity.",
+      "funFacts": [
+        "Matriarchal herds with deep social bonds.",
+        "Communicate with infrasonic rumbles.",
+        "Need large contiguous habitats — corridors are critical."
+      ],
+      "conservationStatus": "Endangered",
+      "imageUrl": "https://images.unsplash.com/photo-1564760055776-e563375cca52?w=1200&q=80"
+    },
+    {
+      "id": "indian_cobra",
+      "category": "REPTILE",
+      "kannadaName": "ನಾಗರ ಹಾವು",
+      "englishName": "Indian Cobra",
+      "scientificName": "Naja naja",
+      "habitat": "Agricultural edges, rocky outcrops, village outskirts.",
+      "ecologicalImportance": "Controls rodents near farms; culturally significant in conservation messaging.",
+      "funFacts": [
+        "Hood display warns before striking.",
+        "Most bites occur when snakes are cornered or stepped on.",
+        "Slow movements reduce encounters — give space."
+      ],
+      "conservationStatus": "Least Concern",
+      "imageUrl": "https://images.unsplash.com/photo-1568430467939-34ba53f73dda?w=1200&q=80"
+    },
+    {
+      "id": "great_hornbill",
+      "category": "BIRD",
+      "kannadaName": "ಮಹಾಕಾಗದ ಹಕ್ಕಿ",
+      "englishName": "Great Hornbill",
+      "scientificName": "Buceros bicornis",
+      "habitat": "Primary evergreen and moist deciduous forests with large canopy trees.",
+      "ecologicalImportance": "Seed disperser for forest giants like figs — nicknamed ‘farmers of the forest’.",
+      "funFacts": [
+        "Loud wingbeats audible in forest canopy.",
+        "Females seal nest cavities during nesting.",
+        "Needs vast undisturbed forest blocks."
+      ],
+      "conservationStatus": "Vulnerable",
+      "imageUrl": "https://images.unsplash.com/photo-1591824438708-ce405f369139?w=1200&q=80"
+    },
+    {
+      "id": "sloth_bear",
+      "category": "MAMMAL",
+      "kannadaName": "ಸ್ಲಾತ್ ಕರಡಿ",
+      "englishName": "Sloth Bear",
+      "scientificName": "Melursus ursinus",
+      "habitat": "Rocky scrub, forest understory rich in termites and fruits.",
+      "ecologicalImportance": "Excavates insect colonies and disperses seeds — engineers microhabitats.",
+      "funFacts": [
+        "Carries cubs on mothers’ backs.",
+        "Excels at clawing termite mounds.",
+        "Give bears space — sudden encounters require calm retreat."
+      ],
+      "conservationStatus": "Vulnerable",
+      "imageUrl": "https://images.unsplash.com/photo-1549366021-9ddb9cdef034?w=1200&q=80"
+    },
+    {
+      "id": "sandalwood_tree",
+      "category": "FLORA",
+      "kannadaName": "ಶ್ರೀಗಂಧ ಮರ",
+      "englishName": "Sandalwood Tree",
+      "scientificName": "Santalum album",
+      "habitat": "Dry deciduous forests; culturally vital across Karnataka.",
+      "ecologicalImportance": "Supports pollinators; culturally anchored conservation campaigns.",
+      "funFacts": [
+        "Parasitic roots tap host species for nutrients.",
+        "Oil prized globally — drives anti-poaching vigilance.",
+        "Plant native saplings with forest department guidance."
+      ],
+      "conservationStatus": "Vulnerable",
+      "imageUrl": "https://images.unsplash.com/photo-1448375240586-882707dba888?w=1200&q=80"
+    },
+    {
+      "id": "king_cobra",
+      "category": "REPTILE",
+      "kannadaName": "ರಾಜ ನಾಗರ ಹಾವು",
+      "englishName": "King Cobra",
+      "scientificName": "Ophiophagus hannah",
+      "habitat": "Dense forests, bamboo thickets, streamsides.",
+      "ecologicalImportance": "Top snake predator — regulates smaller snake populations.",
+      "funFacts": [
+        "World’s longest venomous snake.",
+        "Often retreats before conflict — respect distance.",
+        "Eggs guarded diligently by females."
+      ],
+      "conservationStatus": "Vulnerable",
+      "imageUrl": "https://images.unsplash.com/photo-1519864600265-abb23847ef2c?w=1200&q=80"
+    },
+    {
+      "id": "deer_spotted",
+      "category": "MAMMAL",
+      "kannadaName": "ಚಿತ್ರ ಮಾನ್",
+      "englishName": "Spotted Deer",
+      "scientificName": "Axis axis",
+      "habitat": "Grasslands adjacent to forests — primary prey for large carnivores.",
+      "ecologicalImportance": "Herbivore shaping vegetation; prey base sustaining predators.",
+      "funFacts": [
+        "Alarm calls alert langurs and peers.",
+        "Gregarious herds reduce predation risk.",
+        "Avoid spotlighting at night near forests."
+      ],
+      "conservationStatus": "Least Concern",
+      "imageUrl": "https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=1200&q=80"
+    },
+    {
+      "id": "peacock",
+      "category": "BIRD",
+      "kannadaName": "ನವಿಲು",
+      "englishName": "Indian Peafowl",
+      "scientificName": "Pavo cristatus",
+      "habitat": "Forest edges, village orchards, scrub near agriculture.",
+      "ecologicalImportance": "Seed disperser and insect predator near villages.",
+      "funFacts": [
+        "National bird of India.",
+        "Train feathers used in spectacular courtship.",
+        "Roams villages — drive slowly at dusk."
+      ],
+      "conservationStatus": "Least Concern",
+      "imageUrl": "https://images.unsplash.com/photo-1456926631375-92c8ce872def?w=1200&q=80"
+    }
+  ]
+}

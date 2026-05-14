@@ -1,0 +1,633 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.karunada.vanya"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:4:5-67
+11-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:5:5-79
+12-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:5:22-76
+13    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+13-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:6:5-79
+13-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:6:22-76
+14    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+14-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:7:5-81
+14-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:7:22-78
+15    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+15-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:8:5-77
+15-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:8:22-74
+16    <uses-permission android:name="android.permission.WAKE_LOCK" />
+16-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:23:5-68
+16-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:23:22-65
+17    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+17-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:25:5-81
+17-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:25:22-78
+18    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+18-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:26:5-77
+18-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:26:22-74
+19    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+19-->[com.google.android.recaptcha:recaptcha:18.5.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3bcb79de91a7ff6d87bcc66332dbcf37/transformed/jetified-recaptcha-18.5.1/AndroidManifest.xml:9:5-98
+19-->[com.google.android.recaptcha:recaptcha:18.5.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3bcb79de91a7ff6d87bcc66332dbcf37/transformed/jetified-recaptcha-18.5.1/AndroidManifest.xml:9:22-95
+20
+21    <permission
+21-->[androidx.core:core:1.15.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/c9d61ef439d647979a83fecf645684e2/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+22        android:name="com.karunada.vanya.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+22-->[androidx.core:core:1.15.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/c9d61ef439d647979a83fecf645684e2/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+23        android:protectionLevel="signature" />
+23-->[androidx.core:core:1.15.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/c9d61ef439d647979a83fecf645684e2/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+24
+25    <uses-permission android:name="com.karunada.vanya.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+25-->[androidx.core:core:1.15.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/c9d61ef439d647979a83fecf645684e2/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+25-->[androidx.core:core:1.15.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/c9d61ef439d647979a83fecf645684e2/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+26
+27    <application
+27-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:10:5-39:19
+28        android:name="com.karunada.vanya.KarunadaApplication"
+28-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:11:9-44
+29        android:allowBackup="true"
+29-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:12:9-35
+30        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+30-->[androidx.core:core:1.15.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/c9d61ef439d647979a83fecf645684e2/transformed/core-1.15.0/AndroidManifest.xml:28:18-86
+31        android:debuggable="true"
+32        android:extractNativeLibs="false"
+33        android:icon="@drawable/ic_launcher"
+33-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:13:9-45
+34        android:label="@string/app_name"
+34-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:14:9-41
+35        android:roundIcon="@drawable/ic_launcher_round"
+35-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:15:9-56
+36        android:supportsRtl="true"
+36-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:16:9-35
+37        android:testOnly="true"
+38        android:theme="@style/Theme.KarunadaVanya" >
+38-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:17:9-51
+39        <activity
+39-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:19:9-28:20
+40            android:name="com.karunada.vanya.presentation.MainActivity"
+40-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:20:13-54
+41            android:exported="true"
+41-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:21:13-36
+42            android:theme="@style/Theme.KarunadaVanya"
+42-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:22:13-55
+43            android:windowSoftInputMode="adjustResize" >
+43-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:23:13-55
+44            <intent-filter>
+44-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:24:13-27:29
+45                <action android:name="android.intent.action.MAIN" />
+45-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:25:17-69
+45-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:25:25-66
+46
+47                <category android:name="android.intent.category.LAUNCHER" />
+47-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:26:17-77
+47-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:26:27-74
+48            </intent-filter>
+49        </activity>
+50
+51        <provider
+52            android:name="androidx.core.content.FileProvider"
+52-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:31:13-62
+53            android:authorities="com.karunada.vanya.fileprovider"
+53-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:32:13-64
+54            android:exported="false"
+54-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:33:13-37
+55            android:grantUriPermissions="true" >
+55-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:34:13-47
+56            <meta-data
+56-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:35:13-37:54
+57                android:name="android.support.FILE_PROVIDER_PATHS"
+57-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:36:17-67
+58                android:resource="@xml/file_paths" />
+58-->/Users/chinmaydhoolimane/Downloads/untitled folder/app/src/main/AndroidManifest.xml:37:17-51
+59        </provider>
+60
+61        <activity
+61-->[androidx.compose.ui:ui-tooling-android:1.7.5] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/9e18bb02d35675a46d157a89e096f195/transformed/jetified-ui-tooling-release/AndroidManifest.xml:23:9-25:39
+62            android:name="androidx.compose.ui.tooling.PreviewActivity"
+62-->[androidx.compose.ui:ui-tooling-android:1.7.5] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/9e18bb02d35675a46d157a89e096f195/transformed/jetified-ui-tooling-release/AndroidManifest.xml:24:13-71
+63            android:exported="true" />
+63-->[androidx.compose.ui:ui-tooling-android:1.7.5] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/9e18bb02d35675a46d157a89e096f195/transformed/jetified-ui-tooling-release/AndroidManifest.xml:25:13-36
+64        <activity
+64-->[androidx.compose.ui:ui-test-manifest:1.7.5] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/f124e666528eade4ee7a6f79d2f2d4b8/transformed/jetified-ui-test-manifest-1.7.5/AndroidManifest.xml:23:9-25:39
+65            android:name="androidx.activity.ComponentActivity"
+65-->[androidx.compose.ui:ui-test-manifest:1.7.5] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/f124e666528eade4ee7a6f79d2f2d4b8/transformed/jetified-ui-test-manifest-1.7.5/AndroidManifest.xml:24:13-63
+66            android:exported="true" />
+66-->[androidx.compose.ui:ui-test-manifest:1.7.5] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/f124e666528eade4ee7a6f79d2f2d4b8/transformed/jetified-ui-test-manifest-1.7.5/AndroidManifest.xml:25:13-36
+67
+68        <service
+68-->[com.google.firebase:firebase-storage-ktx:21.0.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/736e7f8b4c76ba091ed8fccefbec06c1/transformed/jetified-firebase-storage-ktx-21.0.1/AndroidManifest.xml:9:9-15:19
+69            android:name="com.google.firebase.components.ComponentDiscoveryService"
+69-->[com.google.firebase:firebase-storage-ktx:21.0.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/736e7f8b4c76ba091ed8fccefbec06c1/transformed/jetified-firebase-storage-ktx-21.0.1/AndroidManifest.xml:10:13-84
+70            android:directBootAware="true"
+70-->[com.google.firebase:firebase-common:21.0.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/32d50540ad1e6944f3eb0b8a3e035ab1/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:32:13-43
+71            android:exported="false" >
+71-->[com.google.firebase:firebase-storage-ktx:21.0.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/736e7f8b4c76ba091ed8fccefbec06c1/transformed/jetified-firebase-storage-ktx-21.0.1/AndroidManifest.xml:11:13-37
+72            <meta-data
+72-->[com.google.firebase:firebase-storage-ktx:21.0.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/736e7f8b4c76ba091ed8fccefbec06c1/transformed/jetified-firebase-storage-ktx-21.0.1/AndroidManifest.xml:12:13-14:85
+73                android:name="com.google.firebase.components:com.google.firebase.storage.ktx.FirebaseStorageLegacyRegistrar"
+73-->[com.google.firebase:firebase-storage-ktx:21.0.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/736e7f8b4c76ba091ed8fccefbec06c1/transformed/jetified-firebase-storage-ktx-21.0.1/AndroidManifest.xml:13:17-125
+74                android:value="com.google.firebase.components.ComponentRegistrar" />
+74-->[com.google.firebase:firebase-storage-ktx:21.0.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/736e7f8b4c76ba091ed8fccefbec06c1/transformed/jetified-firebase-storage-ktx-21.0.1/AndroidManifest.xml:14:17-82
+75            <meta-data
+75-->[com.google.firebase:firebase-storage:21.0.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/becabfd916f810263a5e7ee1be8e74b8/transformed/jetified-firebase-storage-21.0.1/AndroidManifest.xml:30:13-32:85
+76                android:name="com.google.firebase.components:com.google.firebase.storage.FirebaseStorageKtxRegistrar"
+76-->[com.google.firebase:firebase-storage:21.0.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/becabfd916f810263a5e7ee1be8e74b8/transformed/jetified-firebase-storage-21.0.1/AndroidManifest.xml:31:17-118
+77                android:value="com.google.firebase.components.ComponentRegistrar" />
+77-->[com.google.firebase:firebase-storage:21.0.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/becabfd916f810263a5e7ee1be8e74b8/transformed/jetified-firebase-storage-21.0.1/AndroidManifest.xml:32:17-82
+78            <meta-data
+78-->[com.google.firebase:firebase-storage:21.0.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/becabfd916f810263a5e7ee1be8e74b8/transformed/jetified-firebase-storage-21.0.1/AndroidManifest.xml:33:13-35:85
+79                android:name="com.google.firebase.components:com.google.firebase.storage.StorageRegistrar"
+79-->[com.google.firebase:firebase-storage:21.0.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/becabfd916f810263a5e7ee1be8e74b8/transformed/jetified-firebase-storage-21.0.1/AndroidManifest.xml:34:17-107
+80                android:value="com.google.firebase.components.ComponentRegistrar" />
+80-->[com.google.firebase:firebase-storage:21.0.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/becabfd916f810263a5e7ee1be8e74b8/transformed/jetified-firebase-storage-21.0.1/AndroidManifest.xml:35:17-82
+81            <meta-data
+81-->[com.google.firebase:firebase-firestore-ktx:25.1.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/aff72419ce401d3c404d04273ff42d45/transformed/jetified-firebase-firestore-ktx-25.1.1/AndroidManifest.xml:12:13-14:85
+82                android:name="com.google.firebase.components:com.google.firebase.firestore.ktx.FirebaseFirestoreLegacyRegistrar"
+82-->[com.google.firebase:firebase-firestore-ktx:25.1.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/aff72419ce401d3c404d04273ff42d45/transformed/jetified-firebase-firestore-ktx-25.1.1/AndroidManifest.xml:13:17-129
+83                android:value="com.google.firebase.components.ComponentRegistrar" />
+83-->[com.google.firebase:firebase-firestore-ktx:25.1.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/aff72419ce401d3c404d04273ff42d45/transformed/jetified-firebase-firestore-ktx-25.1.1/AndroidManifest.xml:14:17-82
+84            <meta-data
+84-->[com.google.firebase:firebase-firestore:25.1.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/5e63055e4b80b4ba52d0621efd457914/transformed/jetified-firebase-firestore-25.1.1/AndroidManifest.xml:17:13-19:85
+85                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+85-->[com.google.firebase:firebase-firestore:25.1.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/5e63055e4b80b4ba52d0621efd457914/transformed/jetified-firebase-firestore-25.1.1/AndroidManifest.xml:18:17-122
+86                android:value="com.google.firebase.components.ComponentRegistrar" />
+86-->[com.google.firebase:firebase-firestore:25.1.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/5e63055e4b80b4ba52d0621efd457914/transformed/jetified-firebase-firestore-25.1.1/AndroidManifest.xml:19:17-82
+87            <meta-data
+87-->[com.google.firebase:firebase-firestore:25.1.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/5e63055e4b80b4ba52d0621efd457914/transformed/jetified-firebase-firestore-25.1.1/AndroidManifest.xml:20:13-22:85
+88                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+88-->[com.google.firebase:firebase-firestore:25.1.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/5e63055e4b80b4ba52d0621efd457914/transformed/jetified-firebase-firestore-25.1.1/AndroidManifest.xml:21:17-111
+89                android:value="com.google.firebase.components.ComponentRegistrar" />
+89-->[com.google.firebase:firebase-firestore:25.1.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/5e63055e4b80b4ba52d0621efd457914/transformed/jetified-firebase-firestore-25.1.1/AndroidManifest.xml:22:17-82
+90            <meta-data
+90-->[com.google.firebase:firebase-auth-ktx:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/bcb41ca3a3636d66db02bddbd33f0307/transformed/jetified-firebase-auth-ktx-23.1.0/AndroidManifest.xml:11:13-13:85
+91                android:name="com.google.firebase.components:com.google.firebase.auth.ktx.FirebaseAuthLegacyRegistrar"
+91-->[com.google.firebase:firebase-auth-ktx:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/bcb41ca3a3636d66db02bddbd33f0307/transformed/jetified-firebase-auth-ktx-23.1.0/AndroidManifest.xml:12:17-119
+92                android:value="com.google.firebase.components.ComponentRegistrar" />
+92-->[com.google.firebase:firebase-auth-ktx:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/bcb41ca3a3636d66db02bddbd33f0307/transformed/jetified-firebase-auth-ktx-23.1.0/AndroidManifest.xml:13:17-82
+93            <meta-data
+93-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:69:13-71:85
+94                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+94-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:70:17-109
+95                android:value="com.google.firebase.components.ComponentRegistrar" />
+95-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:71:17-82
+96            <meta-data
+96-->[com.google.firebase:firebase-appcheck:18.0.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/0da7dd56e8f992fdf0ff1c41afe89fd5/transformed/jetified-firebase-appcheck-18.0.0/AndroidManifest.xml:25:13-27:85
+97                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar"
+97-->[com.google.firebase:firebase-appcheck:18.0.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/0da7dd56e8f992fdf0ff1c41afe89fd5/transformed/jetified-firebase-appcheck-18.0.0/AndroidManifest.xml:26:17-120
+98                android:value="com.google.firebase.components.ComponentRegistrar" />
+98-->[com.google.firebase:firebase-appcheck:18.0.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/0da7dd56e8f992fdf0ff1c41afe89fd5/transformed/jetified-firebase-appcheck-18.0.0/AndroidManifest.xml:27:17-82
+99            <meta-data
+99-->[com.google.firebase:firebase-appcheck:18.0.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/0da7dd56e8f992fdf0ff1c41afe89fd5/transformed/jetified-firebase-appcheck-18.0.0/AndroidManifest.xml:28:13-30:85
+100                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar"
+100-->[com.google.firebase:firebase-appcheck:18.0.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/0da7dd56e8f992fdf0ff1c41afe89fd5/transformed/jetified-firebase-appcheck-18.0.0/AndroidManifest.xml:29:17-117
+101                android:value="com.google.firebase.components.ComponentRegistrar" />
+101-->[com.google.firebase:firebase-appcheck:18.0.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/0da7dd56e8f992fdf0ff1c41afe89fd5/transformed/jetified-firebase-appcheck-18.0.0/AndroidManifest.xml:30:17-82
+102            <meta-data
+102-->[com.google.firebase:firebase-common-ktx:21.0.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/510feb10459ade8b08eed7304a096fed/transformed/jetified-firebase-common-ktx-21.0.0/AndroidManifest.xml:12:13-14:85
+103                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+103-->[com.google.firebase:firebase-common-ktx:21.0.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/510feb10459ade8b08eed7304a096fed/transformed/jetified-firebase-common-ktx-21.0.0/AndroidManifest.xml:13:17-116
+104                android:value="com.google.firebase.components.ComponentRegistrar" />
+104-->[com.google.firebase:firebase-common-ktx:21.0.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/510feb10459ade8b08eed7304a096fed/transformed/jetified-firebase-common-ktx-21.0.0/AndroidManifest.xml:14:17-82
+105            <meta-data
+105-->[com.google.firebase:firebase-common:21.0.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/32d50540ad1e6944f3eb0b8a3e035ab1/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:35:13-37:85
+106                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+106-->[com.google.firebase:firebase-common:21.0.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/32d50540ad1e6944f3eb0b8a3e035ab1/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:36:17-109
+107                android:value="com.google.firebase.components.ComponentRegistrar" />
+107-->[com.google.firebase:firebase-common:21.0.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/32d50540ad1e6944f3eb0b8a3e035ab1/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:37:17-82
+108        </service>
+109
+110        <activity
+110-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:29:9-46:20
+111            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+111-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:30:13-80
+112            android:excludeFromRecents="true"
+112-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:31:13-46
+113            android:exported="true"
+113-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:32:13-36
+114            android:launchMode="singleTask"
+114-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:33:13-44
+115            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+115-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:34:13-72
+116            <intent-filter>
+116-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:35:13-45:29
+117                <action android:name="android.intent.action.VIEW" />
+117-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:36:17-69
+117-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:36:25-66
+118
+119                <category android:name="android.intent.category.DEFAULT" />
+119-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:38:17-76
+119-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:38:27-73
+120                <category android:name="android.intent.category.BROWSABLE" />
+120-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:39:17-78
+120-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:39:27-75
+121
+122                <data
+122-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:41:17-44:51
+123                    android:host="firebase.auth"
+123-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:42:21-49
+124                    android:path="/"
+124-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:43:21-37
+125                    android:scheme="genericidp" />
+125-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:44:21-48
+126            </intent-filter>
+127        </activity>
+128        <activity
+128-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:47:9-64:20
+129            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+129-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:48:13-79
+130            android:excludeFromRecents="true"
+130-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:49:13-46
+131            android:exported="true"
+131-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:50:13-36
+132            android:launchMode="singleTask"
+132-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:51:13-44
+133            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+133-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:52:13-72
+134            <intent-filter>
+134-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:53:13-63:29
+135                <action android:name="android.intent.action.VIEW" />
+135-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:36:17-69
+135-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:36:25-66
+136
+137                <category android:name="android.intent.category.DEFAULT" />
+137-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:38:17-76
+137-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:38:27-73
+138                <category android:name="android.intent.category.BROWSABLE" />
+138-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:39:17-78
+138-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:39:27-75
+139
+140                <data
+140-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:41:17-44:51
+141                    android:host="firebase.auth"
+141-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:42:21-49
+142                    android:path="/"
+142-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:43:21-37
+143                    android:scheme="recaptcha" />
+143-->[com.google.firebase:firebase-auth:23.1.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/773c015e6944cc45f509ad744bb77b4c/transformed/jetified-firebase-auth-23.1.0/AndroidManifest.xml:44:21-48
+144            </intent-filter>
+145        </activity>
+146
+147        <service
+147-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/67dd978ea1b94119e027809cef4a3ffa/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:24:9-32:19
+148            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+148-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/67dd978ea1b94119e027809cef4a3ffa/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:25:13-94
+149            android:enabled="true"
+149-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/67dd978ea1b94119e027809cef4a3ffa/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:26:13-35
+150            android:exported="false" >
+150-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/67dd978ea1b94119e027809cef4a3ffa/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:27:13-37
+151            <meta-data
+151-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/67dd978ea1b94119e027809cef4a3ffa/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:29:13-31:104
+152                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+152-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/67dd978ea1b94119e027809cef4a3ffa/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:30:17-76
+153                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+153-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/67dd978ea1b94119e027809cef4a3ffa/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:31:17-101
+154        </service>
+155
+156        <activity
+156-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/67dd978ea1b94119e027809cef4a3ffa/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:34:9-41:20
+157            android:name="androidx.credentials.playservices.HiddenActivity"
+157-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/67dd978ea1b94119e027809cef4a3ffa/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:35:13-76
+158            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+158-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/67dd978ea1b94119e027809cef4a3ffa/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:36:13-87
+159            android:enabled="true"
+159-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/67dd978ea1b94119e027809cef4a3ffa/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:37:13-35
+160            android:exported="false"
+160-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/67dd978ea1b94119e027809cef4a3ffa/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:38:13-37
+161            android:fitsSystemWindows="true"
+161-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/67dd978ea1b94119e027809cef4a3ffa/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:39:13-45
+162            android:theme="@style/Theme.Hidden" >
+162-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/67dd978ea1b94119e027809cef4a3ffa/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:40:13-48
+163        </activity>
+164        <activity
+164-->[com.google.android.gms:play-services-auth:20.7.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/4e70941d271dbe27e2616de0f86275ac/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:23:9-27:75
+165            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+165-->[com.google.android.gms:play-services-auth:20.7.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/4e70941d271dbe27e2616de0f86275ac/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:24:13-93
+166            android:excludeFromRecents="true"
+166-->[com.google.android.gms:play-services-auth:20.7.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/4e70941d271dbe27e2616de0f86275ac/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:25:13-46
+167            android:exported="false"
+167-->[com.google.android.gms:play-services-auth:20.7.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/4e70941d271dbe27e2616de0f86275ac/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:26:13-37
+168            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+168-->[com.google.android.gms:play-services-auth:20.7.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/4e70941d271dbe27e2616de0f86275ac/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:27:13-72
+169        <!--
+170            Service handling Google Sign-In user revocation. For apps that do not integrate with
+171            Google Sign-In, this service will never be started.
+172        -->
+173        <service
+173-->[com.google.android.gms:play-services-auth:20.7.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/4e70941d271dbe27e2616de0f86275ac/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:33:9-37:51
+174            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+174-->[com.google.android.gms:play-services-auth:20.7.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/4e70941d271dbe27e2616de0f86275ac/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:34:13-89
+175            android:exported="true"
+175-->[com.google.android.gms:play-services-auth:20.7.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/4e70941d271dbe27e2616de0f86275ac/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:35:13-36
+176            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+176-->[com.google.android.gms:play-services-auth:20.7.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/4e70941d271dbe27e2616de0f86275ac/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:36:13-107
+177            android:visibleToInstantApps="true" />
+177-->[com.google.android.gms:play-services-auth:20.7.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/4e70941d271dbe27e2616de0f86275ac/transformed/jetified-play-services-auth-20.7.0/AndroidManifest.xml:37:13-48
+178
+179        <activity
+179-->[com.google.android.gms:play-services-base:18.5.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/cb495a1acc94f693b9187ac8f98cd3c3/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:5:9-173
+180            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+180-->[com.google.android.gms:play-services-base:18.5.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/cb495a1acc94f693b9187ac8f98cd3c3/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:5:19-85
+181            android:exported="false"
+181-->[com.google.android.gms:play-services-base:18.5.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/cb495a1acc94f693b9187ac8f98cd3c3/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:5:146-170
+182            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+182-->[com.google.android.gms:play-services-base:18.5.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/cb495a1acc94f693b9187ac8f98cd3c3/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:5:86-145
+183
+184        <service
+184-->[androidx.room:room-runtime:2.6.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/bf4d542d6e2fe9931da706ba398fb8bf/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+185            android:name="androidx.room.MultiInstanceInvalidationService"
+185-->[androidx.room:room-runtime:2.6.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/bf4d542d6e2fe9931da706ba398fb8bf/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+186            android:directBootAware="true"
+186-->[androidx.room:room-runtime:2.6.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/bf4d542d6e2fe9931da706ba398fb8bf/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+187            android:exported="false" />
+187-->[androidx.room:room-runtime:2.6.1] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/bf4d542d6e2fe9931da706ba398fb8bf/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+188
+189        <provider
+189-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:29:9-37:20
+190            android:name="androidx.startup.InitializationProvider"
+190-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:30:13-67
+191            android:authorities="com.karunada.vanya.androidx-startup"
+191-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:31:13-68
+192            android:exported="false" >
+192-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:32:13-37
+193            <meta-data
+193-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:34:13-36:52
+194                android:name="androidx.work.WorkManagerInitializer"
+194-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:35:17-68
+195                android:value="androidx.startup" />
+195-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:36:17-49
+196            <meta-data
+196-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/c25995282d9220ab571e0aa738c4641a/transformed/jetified-lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+197                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+197-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/c25995282d9220ab571e0aa738c4641a/transformed/jetified-lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+198                android:value="androidx.startup" />
+198-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/c25995282d9220ab571e0aa738c4641a/transformed/jetified-lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+199            <meta-data
+199-->[androidx.emoji2:emoji2:1.3.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/6cc4ac3ac62fb8d176548ce3b781b976/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+200                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+200-->[androidx.emoji2:emoji2:1.3.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/6cc4ac3ac62fb8d176548ce3b781b976/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:30:17-75
+201                android:value="androidx.startup" />
+201-->[androidx.emoji2:emoji2:1.3.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/6cc4ac3ac62fb8d176548ce3b781b976/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:31:17-49
+202            <meta-data
+202-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+203                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+203-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+204                android:value="androidx.startup" />
+204-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+205        </provider>
+206
+207        <service
+207-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:39:9-45:35
+208            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+208-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:40:13-88
+209            android:directBootAware="false"
+209-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:41:13-44
+210            android:enabled="@bool/enable_system_alarm_service_default"
+210-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:42:13-72
+211            android:exported="false" />
+211-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:43:13-37
+212        <service
+212-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:46:9-52:35
+213            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+213-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:47:13-84
+214            android:directBootAware="false"
+214-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:48:13-44
+215            android:enabled="@bool/enable_system_job_service_default"
+215-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:49:13-70
+216            android:exported="true"
+216-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:50:13-36
+217            android:permission="android.permission.BIND_JOB_SERVICE" />
+217-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:51:13-69
+218        <service
+218-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:53:9-59:35
+219            android:name="androidx.work.impl.foreground.SystemForegroundService"
+219-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:54:13-81
+220            android:directBootAware="false"
+220-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:55:13-44
+221            android:enabled="@bool/enable_system_foreground_service_default"
+221-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:56:13-77
+222            android:exported="false" />
+222-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:57:13-37
+223
+224        <receiver
+224-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:61:9-66:35
+225            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+225-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:62:13-88
+226            android:directBootAware="false"
+226-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:63:13-44
+227            android:enabled="true"
+227-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:64:13-35
+228            android:exported="false" />
+228-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:65:13-37
+229        <receiver
+229-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:67:9-77:20
+230            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+230-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:68:13-106
+231            android:directBootAware="false"
+231-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:69:13-44
+232            android:enabled="false"
+232-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:70:13-36
+233            android:exported="false" >
+233-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:71:13-37
+234            <intent-filter>
+234-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:73:13-76:29
+235                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+235-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:74:17-87
+235-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:74:25-84
+236                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+236-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:75:17-90
+236-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:75:25-87
+237            </intent-filter>
+238        </receiver>
+239        <receiver
+239-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:78:9-88:20
+240            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+240-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:79:13-104
+241            android:directBootAware="false"
+241-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:80:13-44
+242            android:enabled="false"
+242-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:81:13-36
+243            android:exported="false" >
+243-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:82:13-37
+244            <intent-filter>
+244-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:84:13-87:29
+245                <action android:name="android.intent.action.BATTERY_OKAY" />
+245-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:85:17-77
+245-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:85:25-74
+246                <action android:name="android.intent.action.BATTERY_LOW" />
+246-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:86:17-76
+246-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:86:25-73
+247            </intent-filter>
+248        </receiver>
+249        <receiver
+249-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:89:9-99:20
+250            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+250-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:90:13-104
+251            android:directBootAware="false"
+251-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:91:13-44
+252            android:enabled="false"
+252-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:92:13-36
+253            android:exported="false" >
+253-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:93:13-37
+254            <intent-filter>
+254-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:95:13-98:29
+255                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+255-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:96:17-83
+255-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:96:25-80
+256                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+256-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:97:17-82
+256-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:97:25-79
+257            </intent-filter>
+258        </receiver>
+259        <receiver
+259-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:100:9-109:20
+260            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+260-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:101:13-103
+261            android:directBootAware="false"
+261-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:102:13-44
+262            android:enabled="false"
+262-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:103:13-36
+263            android:exported="false" >
+263-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:104:13-37
+264            <intent-filter>
+264-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:106:13-108:29
+265                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+265-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:107:17-79
+265-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:107:25-76
+266            </intent-filter>
+267        </receiver>
+268        <receiver
+268-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:110:9-121:20
+269            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+269-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:111:13-88
+270            android:directBootAware="false"
+270-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:112:13-44
+271            android:enabled="false"
+271-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:113:13-36
+272            android:exported="false" >
+272-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:114:13-37
+273            <intent-filter>
+273-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:116:13-120:29
+274                <action android:name="android.intent.action.BOOT_COMPLETED" />
+274-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:117:17-79
+274-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:117:25-76
+275                <action android:name="android.intent.action.TIME_SET" />
+275-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:118:17-73
+275-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:118:25-70
+276                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+276-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:119:17-81
+276-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:119:25-78
+277            </intent-filter>
+278        </receiver>
+279        <receiver
+279-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:122:9-131:20
+280            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+280-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:123:13-99
+281            android:directBootAware="false"
+281-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:124:13-44
+282            android:enabled="@bool/enable_system_alarm_service_default"
+282-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:125:13-72
+283            android:exported="false" >
+283-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:126:13-37
+284            <intent-filter>
+284-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:128:13-130:29
+285                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+285-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:129:17-98
+285-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:129:25-95
+286            </intent-filter>
+287        </receiver>
+288        <receiver
+288-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:132:9-142:20
+289            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+289-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:133:13-78
+290            android:directBootAware="false"
+290-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:134:13-44
+291            android:enabled="true"
+291-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:135:13-35
+292            android:exported="true"
+292-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:136:13-36
+293            android:permission="android.permission.DUMP" >
+293-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:137:13-57
+294            <intent-filter>
+294-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:139:13-141:29
+295                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+295-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:140:17-88
+295-->[androidx.work:work-runtime:2.10.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/286c473a34a3fc3dd142a63c4cbbd0b2/transformed/work-runtime-2.10.0/AndroidManifest.xml:140:25-85
+296            </intent-filter>
+297        </receiver>
+298
+299        <provider
+299-->[com.google.firebase:firebase-common:21.0.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/32d50540ad1e6944f3eb0b8a3e035ab1/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:23:9-28:39
+300            android:name="com.google.firebase.provider.FirebaseInitProvider"
+300-->[com.google.firebase:firebase-common:21.0.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/32d50540ad1e6944f3eb0b8a3e035ab1/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:24:13-77
+301            android:authorities="com.karunada.vanya.firebaseinitprovider"
+301-->[com.google.firebase:firebase-common:21.0.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/32d50540ad1e6944f3eb0b8a3e035ab1/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:25:13-72
+302            android:directBootAware="true"
+302-->[com.google.firebase:firebase-common:21.0.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/32d50540ad1e6944f3eb0b8a3e035ab1/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:26:13-43
+303            android:exported="false"
+303-->[com.google.firebase:firebase-common:21.0.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/32d50540ad1e6944f3eb0b8a3e035ab1/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:27:13-37
+304            android:initOrder="100" />
+304-->[com.google.firebase:firebase-common:21.0.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/32d50540ad1e6944f3eb0b8a3e035ab1/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:28:13-36
+305
+306        <meta-data
+306-->[com.google.android.gms:play-services-basement:18.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/d9a1db61f3f3173123a057802b8954ca/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:6:9-122
+307            android:name="com.google.android.gms.version"
+307-->[com.google.android.gms:play-services-basement:18.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/d9a1db61f3f3173123a057802b8954ca/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:6:20-65
+308            android:value="@integer/google_play_services_version" />
+308-->[com.google.android.gms:play-services-basement:18.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/d9a1db61f3f3173123a057802b8954ca/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:6:66-119
+309
+310        <receiver
+310-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+311            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+311-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+312            android:directBootAware="false"
+312-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+313            android:enabled="true"
+313-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+314            android:exported="true"
+314-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+315            android:permission="android.permission.DUMP" >
+315-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+316            <intent-filter>
+316-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+317                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+317-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+317-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+318            </intent-filter>
+319            <intent-filter>
+319-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+320                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+320-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+320-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+321            </intent-filter>
+322            <intent-filter>
+322-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+323                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+323-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+323-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+324            </intent-filter>
+325            <intent-filter>
+325-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+326                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+326-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+326-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/3c4fa542a6153c3e05b16421f55c0549/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+327            </intent-filter>
+328        </receiver> <!-- The activities will be merged into the manifest of the hosting app. -->
+329        <activity
+329-->[com.google.android.play:core-common:2.0.3] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/52f561e466d6b6ea8cb181cbc9af9ff7/transformed/jetified-core-common-2.0.3/AndroidManifest.xml:14:9-18:65
+330            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+330-->[com.google.android.play:core-common:2.0.3] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/52f561e466d6b6ea8cb181cbc9af9ff7/transformed/jetified-core-common-2.0.3/AndroidManifest.xml:15:13-93
+331            android:exported="false"
+331-->[com.google.android.play:core-common:2.0.3] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/52f561e466d6b6ea8cb181cbc9af9ff7/transformed/jetified-core-common-2.0.3/AndroidManifest.xml:16:13-37
+332            android:stateNotNeeded="true"
+332-->[com.google.android.play:core-common:2.0.3] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/52f561e466d6b6ea8cb181cbc9af9ff7/transformed/jetified-core-common-2.0.3/AndroidManifest.xml:17:13-42
+333            android:theme="@style/Theme.PlayCore.Transparent" />
+333-->[com.google.android.play:core-common:2.0.3] /Users/chinmaydhoolimane/.gradle/caches/9.0.0/transforms/52f561e466d6b6ea8cb181cbc9af9ff7/transformed/jetified-core-common-2.0.3/AndroidManifest.xml:18:13-62
+334    </application>
+335
+336</manifest>

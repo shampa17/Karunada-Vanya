@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.karunada.vanya.app-debug-86:/xml_splash_scene.xml.flat",
+        "source": "com.karunada.vanya.app-main-88:/xml/splash_scene.xml"
+    },
+    {
+        "merged": "com.karunada.vanya.app-debug-86:/drawable_ic_tiger_silhouette.xml.flat",
+        "source": "com.karunada.vanya.app-main-88:/drawable/ic_tiger_silhouette.xml"
+    },
+    {
+        "merged": "com.karunada.vanya.app-debug-86:/drawable_ic_launcher.xml.flat",
+        "source": "com.karunada.vanya.app-main-88:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.karunada.vanya.app-debug-86:/drawable_ic_launcher_round.xml.flat",
+        "source": "com.karunada.vanya.app-main-88:/drawable/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.karunada.vanya.app-debug-86:/drawable_bg_forest_gradient.xml.flat",
+        "source": "com.karunada.vanya.app-main-88:/drawable/bg_forest_gradient.xml"
+    },
+    {
+        "merged": "com.karunada.vanya.app-debug-86:/xml_file_paths.xml.flat",
+        "source": "com.karunada.vanya.app-main-88:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.karunada.vanya.app-debug-86:/raw_sounds_readme.txt.flat",
+        "source": "com.karunada.vanya.app-main-88:/raw/sounds_readme.txt"
+    },
+    {
+        "merged": "com.karunada.vanya.app-debug-86:/layout_motion_splash.xml.flat",
+        "source": "com.karunada.vanya.app-main-88:/layout/motion_splash.xml"
+    }
+]

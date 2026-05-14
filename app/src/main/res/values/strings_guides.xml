@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guide_elephant_farm_body">
+        DO: Stay calm; move to safe elevation; alert neighbours and FD.\n
+        DON\'T: Shout, burst crackers repeatedly, or corner calves.\n
+        Steps: (1) Gather children indoors. (2) Inform Range Officer. (3) Use designated corridors.\n
+        Emergency: Karnataka FD control room &amp; known local rescue cells.
+    </string>
+    <string name="guide_leopard_school_body">
+        DO: Shelter drill; escort children in groups after daylight.\n
+        DON\'T: Feed dogs openly near scrub; discard meat scraps.\n
+        Steps: (1) Inform teachers first. (2) Stick to lit paths. (3) Avoid lone movement.\n
+        Emergency: Police 112, FD rapid response where available.
+    </string>
+    <string name="guide_snake_house_body">
+        DO: Isolate room; keep visuals on snake from distance.\n
+        DON\'T: Attack with sticks (bite risk rises).\n
+        Steps: (1) Call licensed rescuer. (2) Watch exits. (3) Photo from safe distance.\n
+        Emergency: 108 / licensed snake rescue networks.
+    </string>
+    <string name="guide_tiger_sighting_body">
+        DO: Face animal; back away slowly; stick with group.\n
+        DON\'T: Run or crouch abruptly.\n
+        Steps: (1) Alert FD instantly with GPS pin. (2) Warn villagers downstream.\n
+        Emergency: FD wireless / Rapid Response Unit per landscape SOP.
+    </string>
+    <string name="guide_boar_body">
+        DO: Bright torches; avoid dense scrub at dusk.\n
+        DON\'T: Dogs pursuing sounders.\n
+        Steps: (1) Fence kitchen waste. (2) Travel in pairs. (3) Report crop raids early.\n
+        Emergency: Local veterinary / FD conflict desks.
+    </string>
+</resources>

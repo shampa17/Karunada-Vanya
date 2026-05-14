@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Karunada-Vanya</string>
+    <string name="tagline">Protect Wildlife, Protect Villages</string>
+
+    <string name="cd_tiger_silhouette">Animated tiger silhouette</string>
+    <string name="cd_nav_home">Home</string>
+    <string name="cd_nav_alerts">Alerts</string>
+    <string name="cd_nav_wiki">Wiki</string>
+    <string name="cd_nav_ai">GenAI assistant</string>
+    <string name="cd_fab_post_alert">Post alert</string>
+
+    <!-- Dashboard -->
+    <string name="dash_wiki_title">Wildlife Wiki</string>
+    <string name="dash_wiki_sub">Offline-ready field guide</string>
+    <string name="dash_alerts_title">Movement Alerts</string>
+    <string name="dash_alerts_sub">Community safety radar</string>
+    <string name="dash_coexist_title">Co-existence Guide</string>
+    <string name="dash_coexist_sub">Safety when animals appear</string>
+    <string name="dash_sounds_title">Forest Sounds</string>
+    <string name="dash_sounds_sub">Listen &amp; learn</string>
+    <string name="dash_emergency_title">Emergency Contacts</string>
+    <string name="dash_emergency_sub">One-tap forest hotlines</string>
+    <string name="dash_forests_title">Nearby Forest Info</string>
+    <string name="dash_forests_sub">Reserves across Karnataka</string>
+    <string name="dash_quiz_title">Wildlife Quiz</string>
+    <string name="dash_quiz_sub">Learn through play</string>
+    <string name="dash_ai_title">GenAI Hub</string>
+    <string name="dash_ai_sub">Ask &amp; stay safer</string>
+    <string name="dash_settings_title">Language &amp; badges</string>
+    <string name="dash_settings_sub">Kannada / English</string>
+
+    <!-- Wiki -->
+    <string name="wiki_search_hint">Search species…</string>
+    <string name="wiki_filter_all">All</string>
+    <string name="wiki_filter_mammal">Mammals</string>
+    <string name="wiki_filter_reptile">Reptiles</string>
+    <string name="wiki_filter_bird">Birds</string>
+    <string name="wiki_filter_flora">Flora</string>
+    <string name="wiki_fun_facts">Fun facts</string>
+    <string name="wiki_ecology">Ecological importance</string>
+
+    <!-- Alerts -->
+    <string name="alerts_title">Movement Alerts</string>
+    <string name="alerts_empty">No active alerts in the last 6 hours.</string>
+    <string name="alerts_severity_high">High danger</string>
+    <string name="alerts_severity_medium">Medium danger</string>
+    <string name="alerts_severity_low">Low danger</string>
+    <string name="post_alert_title">Report movement</string>
+    <string name="field_village">Village name</string>
+    <string name="field_description">Short description</string>
+    <string name="field_reporter">Reporter name</string>
+    <string name="field_image_optional">Attach photo (optional)</string>
+    <string name="action_submit">Submit alert</string>
+    <string name="action_capture_location">Use GPS</string>
+    <string name="alert_map_title">Nearby map</string>
+
+    <!-- Coexistence -->
+    <string name="coexist_title">Co-existence guides</string>
+    <string name="coexist_read_aloud">Read aloud</string>
+    <string name="coexist_stop">Stop</string>
+
+    <!-- Sounds -->
+    <string name="sounds_title">Forest sounds</string>
+    <string name="sounds_missing">Add lightweight MP3 files to res/raw/ (see sounds_readme.txt).</string>
+
+    <!-- Emergency -->
+    <string name="emergency_title">Emergency contacts</string>
+    <string name="emergency_call">Call</string>
+    <string name="emergency_filter_hint">Filter by district</string>
+
+    <!-- Forests -->
+    <string name="forests_title">Iconic Karnataka forests</string>
+
+    <!-- Quiz -->
+    <string name="quiz_title">Wildlife quiz</string>
+    <string name="quiz_next">Next</string>
+    <string name="quiz_finish">Finish</string>
+
+    <!-- AI -->
+    <string name="ai_hub_title">GenAI Hub</string>
+    <string name="ai_chat_tab">Wildlife chat</string>
+    <string name="ai_safety_tab">Safety assistant</string>
+    <string name="ai_summary_tab">Alert summary</string>
+    <string name="ai_hint_chat">Ask about Karnataka wildlife…</string>
+    <string name="ai_hint_safety">Describe your situation…</string>
+    <string name="ai_action_send">Ask</string>
+    <string name="ai_action_summarize">Summarize recent alerts</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_badges">Achievement badges</string>
+    <string name="badge_first_alert">First guardian alert</string>
+    <string name="badge_quiz_star">Quiz champion</string>
+    <string name="badge_sound_listener">Forest listener</string>
+
+    <!-- Guides -->
+    <string name="guide_elephant_farm_title">Elephant entering farm</string>
+    <string name="guide_leopard_school_title">Leopard near school</string>
+    <string name="guide_snake_house_title">Snake inside house</string>
+    <string name="guide_tiger_sighting_title">Tiger sighting</string>
+    <string name="guide_boar_title">Wild boar conflict prevention</string>
+
+    <!-- Misc -->
+    <string name="loading">Loading…</string>
+    <string name="error_generic">Something went wrong. Try again.</string>
+    <string name="notifications_channel_facts">Daily wildlife facts</string>
+</resources>

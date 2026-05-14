@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="forest_deep">#1B4332</color>
+    <color name="forest_leaf">#2D6A4F</color>
+    <color name="forest_canopy">#40916C</color>
+    <color name="forest_mist">#D8F3DC</color>
+    <color name="earth_brown">#8B5E34</color>
+    <color name="danger_high">#D00000</color>
+    <color name="danger_mid">#F48C06</color>
+    <color name="danger_low">#FFBA08</color>
+</resources>

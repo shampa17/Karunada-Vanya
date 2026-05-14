@@ -1,0 +1,44 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Which big cat is Karnataka's flagship reserve species?",
+      "options": ["Lion", "Tiger", "Cheetah", "Snow leopard"],
+      "correctIndex": 1,
+      "explanation": "Bengal tiger anchors conservation across Bandipur, Nagarhole, BRT, Kali TR."
+    },
+    {
+      "id": "q2",
+      "question": "When elephants approach farms at night, what is safest?",
+      "options": [
+        "Run loudly toward them",
+        "Stay calm, shelter indoors, alert FD",
+        "Flash bright lasers into eyes",
+        "Leave gates wide open blindly"
+      ],
+      "correctIndex": 1,
+      "explanation": "Calm retreat + department coordination reduces conflict risk."
+    },
+    {
+      "id": "q3",
+      "question": "Great hornbills mainly help forests by:",
+      "options": ["Digging caves", "Dispersing seeds of canopy trees", "Storing honey", "Controlling fish"],
+      "correctIndex": 1,
+      "explanation": "Fruit specialists spreading figs and other giants."
+    },
+    {
+      "id": "q4",
+      "question": "Indian cobras prefer:",
+      "options": ["Only water", "Rodent-rich edges near villages", "High alpine snow", "Deep ocean"],
+      "correctIndex": 1,
+      "explanation": "Rodents concentrate near grain stores — snakes follow prey."
+    },
+    {
+      "id": "q5",
+      "question": "Community alerts in Karunada-Vanya expire after:",
+      "options": ["30 minutes", "6 hours", "30 days", "Never"],
+      "correctIndex": 1,
+      "explanation": "Six-hour TTL keeps the feed focused on immediate safety."
+    }
+  ]
+}

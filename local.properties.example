@@ -1,0 +1,2 @@
+# Copy to local.properties (ignored by git) and fill in your Gemini API key.
+GEMINI_API_KEY=

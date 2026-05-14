@@ -1,0 +1,48 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function validAlert() {
+      return request.resource.data.keys().hasAll([
+          'animalType', 'village', 'latitude', 'longitude',
+          'timestamp', 'severity', 'description', 'reporterName'
+        ])
+        && request.resource.data.village is string
+        && request.resource.data.village.size() > 0
+        && request.resource.data.village.size() < 200
+        && request.resource.data.description is string
+        && request.resource.data.description.size() < 600
+        && request.resource.data.reporterName is string
+        && request.resource.data.reporterName.size() < 120
+        && request.resource.data.latitude is number
+        && request.resource.data.longitude is number
+        && request.resource.data.timestamp is number
+        && request.resource.data.severity in ['HIGH', 'MEDIUM', 'LOW'];
+    }
+
+    match /alerts/{alertId} {
+      allow read: if true;
+      allow create: if signedIn() && validAlert();
+      // Prefer scheduled Cloud Functions / TTL for expiry instead of client deletes.
+      allow update, delete: if false;
+    }
+
+    match /users/{uid} {
+      allow read, write: if signedIn() && request.auth.uid == uid;
+    }
+
+    match /wildlife/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    match /guides/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+  }
+}

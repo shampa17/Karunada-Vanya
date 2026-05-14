@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಕರುನಾಡ ವನ್ಯ</string>
+    <string name="tagline">ವನ್ಯಜೀವಿ ರಕ್ಷಿಸಿ, ಗ್ರಾಮಗಳನ್ನು ರಕ್ಷಿಸಿ</string>
+    <string name="dash_wiki_title">ವನ್ಯಜೀವಿ ವಿಕಿ</string>
+    <string name="dash_alerts_title">ಚಲನೆಯ ಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="dash_coexist_title">ಸಹ ಅಸ್ತಿತ್ವ ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="dash_sounds_title">ಕಾಡಿನ ಧ್ವನಿಗಳು</string>
+    <string name="dash_emergency_title">ತುರ್ತು ಸಂಪರ್ಕಗಳು</string>
+    <string name="dash_forests_title">ಹತ್ತಿರದ ಅರಣ್ಯ ಮಾಹಿತಿ</string>
+    <string name="loading">ಲೋಡ್ ಆಗುತ್ತಿದೆ…</string>
+</resources>
